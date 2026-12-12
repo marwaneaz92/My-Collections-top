@@ -13,3 +13,8 @@
 
 ## 1.1.0
 - Existing collections, editor, themes, search and ZIP backup/restore.
+
+## 1.3.1 – 2026-12-12
+- Added a GitHub Actions Android build workflow that produces an installable debug APK artifact after pushes to `main` or manual runs.
+- Expanded setup instructions for GitHub Pages and APK retrieval.
+- Kept the existing IndexedDB database name and stores; no destructive database reset was added.
