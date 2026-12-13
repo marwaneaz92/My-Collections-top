@@ -44,3 +44,7 @@ The IndexedDB database name remains `mycollections`. Version 2 adds a `documents
 
 ## Backup format
 ZIP contains `manifest.json`, image blobs under `photos/`, and PDF blobs under `documents/`. Restore merges records and skips duplicate IDs.
+
+
+## APK workflow filename
+The Android build workflow is stored at `.github/workflows/android-apk.yml`. After uploading the project contents to the repository root on `main`, open Actions and select **Build My Collections Android APK**. When the run succeeds, open the run, scroll to **Artifacts**, download `My-Collections-Android-APK`, extract the downloaded ZIP, and install `app-debug.apk` on Android. This is a debug APK for personal testing, not a Play Store-signed release.
